@@ -1,0 +1,14 @@
+# Test dependencies
+pytest>=6.0
+pytest-cov>=2.0
+
+# Development dependencies  
+black>=21.0
+isort>=5.0
+flake8>=3.8
+mypy>=0.800
+
+# Build dependencies
+setuptools>=45
+wheel
+twine
